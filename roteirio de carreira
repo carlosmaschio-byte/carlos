@@ -1,0 +1,122 @@
+🧭 Roadmap Completo de Carreira em Inteligência Artificial
+1. Fundamentos (0–6 meses)
+Habilidades essenciais
+Programação: Python (Pandas, NumPy, Matplotlib).
+
+Matemática: Estatística, probabilidade, álgebra linear, cálculo básico.
+
+Lógica de programação e algoritmos.
+
+Projetos sugeridos
+Análise exploratória de dados (dataset público).
+
+Previsão simples (ex.: preços de imóveis).
+
+Classificação de textos (spam vs não spam).
+
+Recursos
+Cursos introdutórios na DIO, Coursera ou Udemy.
+
+Livro: Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow.
+
+2. Machine Learning (6–12 meses)
+Habilidades
+Algoritmos clássicos: regressão, árvores de decisão, SVM, clustering.
+
+Avaliação de modelos: precisão, recall, F1-score.
+
+Feature engineering e validação cruzada.
+
+Projetos sugeridos
+Previsão de churn de clientes.
+
+Sistema de recomendação (filmes, produtos).
+
+Classificação de imagens simples.
+
+Ferramentas
+Scikit-learn para ML tradicional.
+
+Jupyter Notebook para experimentos.
+
+3. Deep Learning (12–18 meses)
+Habilidades
+Redes neurais artificiais (ANNs).
+
+CNNs para visão computacional.
+
+RNNs e Transformers para NLP.
+
+Projetos sugeridos
+Reconhecimento de imagens (ex.: gatos vs cachorros).
+
+Chatbot com processamento de linguagem natural.
+
+Análise de sentimentos em redes sociais.
+
+Ferramentas
+TensorFlow ou PyTorch.
+
+Keras para prototipagem rápida.
+
+4. Cloud & MLOps (18–24 meses)
+Habilidades
+Deploy de modelos em AWS, Azure ou GCP.
+
+Pipelines de ML (CI/CD, versionamento de modelos).
+
+Monitoramento e escalabilidade de IA.
+
+Projetos sugeridos
+API REST com modelo de ML.
+
+Pipeline automatizado de treinamento e deploy.
+
+Certificações
+Microsoft Azure AI Engineer Associate.
+
+AWS Machine Learning Specialty.
+
+5. IA Generativa e Avançada (24–36 meses)
+Habilidades
+Modelos de linguagem (LLMs) como GPT.
+
+Geração de imagens com Stable Diffusion ou MidJourney.
+
+Fine-tuning de modelos pré-treinados.
+
+Projetos sugeridos
+Aplicativo que gera conteúdo (texto ou imagem).
+
+Ferramenta de apoio à escrita com IA.
+
+Sistema de apoio à decisão usando IA generativa.
+
+6. Especialização e Liderança (36+ meses)
+Caminhos possíveis
+Pesquisa e inovação: trabalhar em novos modelos e algoritmos.
+
+Aplicação prática: aplicar IA em setores como saúde, finanças, varejo.
+
+Gestão: liderar equipes de IA e projetos estratégicos.
+
+Certificações avançadas
+TensorFlow Developer Certificate.
+
+Google Professional Machine Learning Engineer.
+
+Networking
+Participar de conferências (NeurIPS, ICML, CVPR).
+
+Publicar artigos ou projetos open-source.
+
+🎯 Resultado esperado
+Seguindo esse roadmap, você terá:
+
+Portfólio robusto com projetos práticos.
+
+Conhecimento sólido em ML, DL, IA generativa e MLOps.
+
+Certificações reconhecidas internacionalmente.
+
+Capacidade de atuar tanto em pesquisa quanto em aplicação prática.
